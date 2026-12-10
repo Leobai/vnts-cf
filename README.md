@@ -2,7 +2,7 @@
 
 #### [VNT](https://github.com/vnt-dev/vnt) 是一个简便高效的异地组网、内网穿透工具，源项目使用 Rust 实现。本项目使用 Cloudflare Worker + Durable Object 实现了 JavaScript 版本的 WebSocket [VNTS](https://github.com/vnt-dev/vnts) 服务端，支持网络中继转发，并转发 P2P 打洞信息。需要注意：Cloudflare 不向 Worker 暴露客户端源端口，服务端下发的 `public_port` 为 0；UDP P2P 仍可能通过客户端 STUN 端口成功，TCP P2P 通常不可用，可靠通信方式是 WebSocket 中继。具体区别见下文 P2P 说明。
 
-#### 本项目由 <a href="https://deepwiki.com/lmq8267/vnts-cf"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"></a> 搓出来，已知问题是不能使用 `-W` 服务端加密 参数，其他暂未发现，可以测试反馈或帮忙修复优化！
+#### 本项目由 <a href="https://deepwiki.com/leobai/vnts-cf"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"></a> 搓出来，已知问题是不能使用 `-W` 服务端加密 参数，其他暂未发现，可以测试反馈或帮忙修复优化！
 
 > **注意：本项目仅供学习交流使用**
 
